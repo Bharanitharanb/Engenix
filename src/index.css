@@ -5,6 +5,13 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-image: url('/public/Background.jpg');
+  background-size: cover;            
+  background-position: center center; 
+  background-attachment: fixed;       
+  height: 100%;                      
+  margin: 0;                          
+
 }
 
 code {
